@@ -1,0 +1,16 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:secrets": "bash -c 'source dev-secrets.sh && exec $SHELL'",
+    "dev:start": "./mvnw spring-boot:run",
+    "dev:install": "./mvnw dependency:resolve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
